@@ -1,0 +1,42 @@
+﻿<Page x:Class="WpfAdmin.PersonenPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:WpfAdmin"
+      mc:Ignorable="d" 
+      d:DesignHeight="680" d:DesignWidth="970"
+      Title="PersonenPage">
+
+    <Grid Background="WhiteSmoke">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="570" />
+            <ColumnDefinition Width="1*" />
+        </Grid.ColumnDefinitions>
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Grid.Column="0" Margin="10">
+            <ListBox x:Name="lsbPersonen" Height="625" Width="550" SelectionChanged="LsbPersonen_SelectionChanged" FontSize="16"></ListBox>
+        </ScrollViewer>
+        <StackPanel Grid.Column="1" Margin="10">
+            <StackPanel Height="50" Orientation="Horizontal">
+                <Label Content="Login" Margin="5" Width="150" FontSize="16"></Label>
+                <Label x:Name="lblLogin" Margin="5" FontSize="16"></Label>
+            </StackPanel>
+            <StackPanel Height="50" Orientation="Horizontal" >
+                <Label Content="Reg. datum" Margin="5" Width="150" FontSize="16"></Label>
+                <Label x:Name="lblDatum" Margin="5" FontSize="16"></Label>
+            </StackPanel>
+            <StackPanel Height="50" Orientation="Horizontal">
+                <Label Content="Is admin?" Margin="5" Width="150" FontSize="16"></Label>
+                <Label x:Name="lblIsAdmin" Margin="5" FontSize="16"></Label>
+            </StackPanel>
+            <StackPanel Height="250" HorizontalAlignment="Right" Margin="0,75,25,75">
+                <Image x:Name="imgProfielfoto" Height="250" Width="250"/>
+            </StackPanel>
+            <StackPanel Height="80" Orientation="Horizontal" HorizontalAlignment="Center">
+                <Button x:Name="btnModify" Width="100" Height="25" Margin="5" Content="🖋️ Bewerk" Click="BtnModify_Click" Background="White" FontSize="16" VerticalAlignment="Bottom"></Button>
+                <Button x:Name="btnDelete" Width="100" Height="25" Margin="5" Content="🚮 Verwijder" Click="BtnDelete_Click" Background="White" FontSize="16" VerticalAlignment="Bottom"></Button>
+                <Button x:Name="btnNew" Width="100" Height="25" Margin="5" Content="➕ Nieuw" Click="BtnNew_Click" Background="White" FontSize="16" VerticalAlignment="Bottom"></Button>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Page>

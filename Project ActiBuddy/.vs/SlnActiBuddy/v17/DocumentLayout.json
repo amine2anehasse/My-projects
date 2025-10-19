@@ -1,0 +1,649 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfuser\\confirmatiepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|solutionrelative:wpfuser\\confirmatiepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfuser\\confirmatiepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|solutionrelative:wpfuser\\confirmatiepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfadmin\\readactiviteitpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|solutionrelative:wpfadmin\\readactiviteitpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfadmin\\personenpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|solutionrelative:wpfadmin\\personenpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfadmin\\personenpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|solutionrelative:wpfadmin\\personenpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfadmin\\createupdatepersoonpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|solutionrelative:wpfadmin\\createupdatepersoonpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FBA3442-8A40-43B9-8DFE-7339F5D1812F}|CLActiBuddy\\CLActiBuddy.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\clactibuddy\\activiteit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FBA3442-8A40-43B9-8DFE-7339F5D1812F}|CLActiBuddy\\CLActiBuddy.csproj|solutionrelative:clactibuddy\\activiteit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfadmin\\createupdatepersoonpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|solutionrelative:wpfadmin\\createupdatepersoonpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfadmin\\confirmatiepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|solutionrelative:wpfadmin\\confirmatiepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfuser\\createupdateactiviteitpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|solutionrelative:wpfuser\\createupdateactiviteitpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfuser\\createupdateactiviteitpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|solutionrelative:wpfuser\\createupdateactiviteitpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfuser\\organiserenpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|solutionrelative:wpfuser\\organiserenpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfuser\\activiteitenpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|solutionrelative:wpfuser\\activiteitenpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfuser\\readactiviteitpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|solutionrelative:wpfuser\\readactiviteitpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfadmin\\activiteitenpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|solutionrelative:wpfadmin\\activiteitenpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfadmin\\readactiviteitpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|solutionrelative:wpfadmin\\readactiviteitpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfadmin\\activiteitenpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|solutionrelative:wpfadmin\\activiteitenpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfadmin\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|solutionrelative:wpfadmin\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfadmin\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|solutionrelative:wpfadmin\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfadmin\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|solutionrelative:wpfadmin\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfadmin\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|solutionrelative:wpfadmin\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FBA3442-8A40-43B9-8DFE-7339F5D1812F}|CLActiBuddy\\CLActiBuddy.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\clactibuddy\\activiteitcultuur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FBA3442-8A40-43B9-8DFE-7339F5D1812F}|CLActiBuddy\\CLActiBuddy.csproj|solutionrelative:clactibuddy\\activiteitcultuur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfadmin\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|solutionrelative:wpfadmin\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfuser\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|solutionrelative:wpfuser\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfadmin\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|solutionrelative:wpfadmin\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfadmin\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|solutionrelative:wpfadmin\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FBA3442-8A40-43B9-8DFE-7339F5D1812F}|CLActiBuddy\\CLActiBuddy.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\clactibuddy\\persoon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FBA3442-8A40-43B9-8DFE-7339F5D1812F}|CLActiBuddy\\CLActiBuddy.csproj|solutionrelative:clactibuddy\\persoon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FBA3442-8A40-43B9-8DFE-7339F5D1812F}|CLActiBuddy\\CLActiBuddy.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\clactibuddy\\deelname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FBA3442-8A40-43B9-8DFE-7339F5D1812F}|CLActiBuddy\\CLActiBuddy.csproj|solutionrelative:clactibuddy\\deelname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FBA3442-8A40-43B9-8DFE-7339F5D1812F}|CLActiBuddy\\CLActiBuddy.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\clactibuddy\\activiteitsport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FBA3442-8A40-43B9-8DFE-7339F5D1812F}|CLActiBuddy\\CLActiBuddy.csproj|solutionrelative:clactibuddy\\activiteitsport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfadmin\\confirmatiepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}|WpfAdmin\\WpfAdmin.csproj|solutionrelative:wpfadmin\\confirmatiepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfuser\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|solutionrelative:wpfuser\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfuser\\activiteitenpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|solutionrelative:wpfuser\\activiteitenpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfuser\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|solutionrelative:wpfuser\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Zetla\\AppData\\Local\\Temp\\.vsdbgsrc\\34dfc3a7088062bd73a76659af1050c38fe1b7a52a793efe713cdf30b883c6a4\\-Module-.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfuser\\readactiviteitpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|solutionrelative:wpfuser\\readactiviteitpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfuser\\organiserenpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|solutionrelative:wpfuser\\organiserenpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfuser\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|solutionrelative:wpfuser\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\wpfuser\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}|WpfUser\\WpfUser.csproj|solutionrelative:wpfuser\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FBA3442-8A40-43B9-8DFE-7339F5D1812F}|CLActiBuddy\\CLActiBuddy.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\clactibuddy\\activiteithobby.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FBA3442-8A40-43B9-8DFE-7339F5D1812F}|CLActiBuddy\\CLActiBuddy.csproj|solutionrelative:clactibuddy\\activiteithobby.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FBA3442-8A40-43B9-8DFE-7339F5D1812F}|CLActiBuddy\\CLActiBuddy.csproj|c:\\odisee\\ooad project noa golger\\slnactibuddy\\clactibuddy\\clactibuddy.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0FBA3442-8A40-43B9-8DFE-7339F5D1812F}|CLActiBuddy\\CLActiBuddy.csproj|solutionrelative:clactibuddy\\clactibuddy.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 27,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\App.config",
+              "RelativeDocumentMoniker": "WpfAdmin\\App.config",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\App.config",
+              "RelativeToolTip": "WpfAdmin\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-05-22T23:56:09.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WpfAdmin\\MainWindow.xaml",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\MainWindow.xaml",
+              "RelativeToolTip": "WpfAdmin\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-11T17:22:03.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\App.config",
+              "RelativeDocumentMoniker": "WpfUser\\App.config",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\App.config",
+              "RelativeToolTip": "WpfUser\\App.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-05-11T15:42:38.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\App.xaml.cs",
+              "RelativeDocumentMoniker": "WpfAdmin\\App.xaml.cs",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\App.xaml.cs",
+              "RelativeToolTip": "WpfAdmin\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T15:42:17.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\App.xaml",
+              "RelativeDocumentMoniker": "WpfAdmin\\App.xaml",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\App.xaml",
+              "RelativeToolTip": "WpfAdmin\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-11T15:42:12.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "-Module-.cs",
+              "DocumentMoniker": "C:\\Users\\Zetla\\AppData\\Local\\Temp\\.vsdbgsrc\\34dfc3a7088062bd73a76659af1050c38fe1b7a52a793efe713cdf30b883c6a4\\-Module-.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Users\\Zetla\\AppData\\Local\\Temp\\.vsdbgsrc\\34dfc3a7088062bd73a76659af1050c38fe1b7a52a793efe713cdf30b883c6a4\\-Module-.cs",
+              "ToolTip": "C:\\Users\\Zetla\\AppData\\Local\\Temp\\.vsdbgsrc\\34dfc3a7088062bd73a76659af1050c38fe1b7a52a793efe713cdf30b883c6a4\\-Module-.cs",
+              "RelativeToolTip": "..\\..\\..\\Users\\Zetla\\AppData\\Local\\Temp\\.vsdbgsrc\\34dfc3a7088062bd73a76659af1050c38fe1b7a52a793efe713cdf30b883c6a4\\-Module-.cs",
+              "ViewState": "AQIAAHksAAAAAAAAAAAewJIsAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-16T15:40:59.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ConfirmatiePage.xaml",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\ConfirmatiePage.xaml",
+              "RelativeDocumentMoniker": "WpfAdmin\\ConfirmatiePage.xaml",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\ConfirmatiePage.xaml",
+              "RelativeToolTip": "WpfAdmin\\ConfirmatiePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-14T17:58:23.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ActiviteitCultuur.cs",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\CLActiBuddy\\ActiviteitCultuur.cs",
+              "RelativeDocumentMoniker": "CLActiBuddy\\ActiviteitCultuur.cs",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\CLActiBuddy\\ActiviteitCultuur.cs",
+              "RelativeToolTip": "CLActiBuddy\\ActiviteitCultuur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T14:00:45.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ActiviteitHobby.cs",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\CLActiBuddy\\ActiviteitHobby.cs",
+              "RelativeDocumentMoniker": "CLActiBuddy\\ActiviteitHobby.cs",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\CLActiBuddy\\ActiviteitHobby.cs",
+              "RelativeToolTip": "CLActiBuddy\\ActiviteitHobby.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T14:00:41.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ActiviteitSport.cs",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\CLActiBuddy\\ActiviteitSport.cs",
+              "RelativeDocumentMoniker": "CLActiBuddy\\ActiviteitSport.cs",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\CLActiBuddy\\ActiviteitSport.cs",
+              "RelativeToolTip": "CLActiBuddy\\ActiviteitSport.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T14:00:29.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Persoon.cs",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\CLActiBuddy\\Persoon.cs",
+              "RelativeDocumentMoniker": "CLActiBuddy\\Persoon.cs",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\CLActiBuddy\\Persoon.cs",
+              "RelativeToolTip": "CLActiBuddy\\Persoon.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAL4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T13:57:55.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ActiviteitenPage.xaml",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\ActiviteitenPage.xaml",
+              "RelativeDocumentMoniker": "WpfAdmin\\ActiviteitenPage.xaml",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\ActiviteitenPage.xaml",
+              "RelativeToolTip": "WpfAdmin\\ActiviteitenPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-13T13:19:23.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Deelname.cs",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\CLActiBuddy\\Deelname.cs",
+              "RelativeDocumentMoniker": "CLActiBuddy\\Deelname.cs",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\CLActiBuddy\\Deelname.cs",
+              "RelativeToolTip": "CLActiBuddy\\Deelname.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAACYAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T03:43:39.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConfirmatiePage.xaml",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\ConfirmatiePage.xaml",
+              "RelativeDocumentMoniker": "WpfUser\\ConfirmatiePage.xaml",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\ConfirmatiePage.xaml",
+              "RelativeToolTip": "WpfUser\\ConfirmatiePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-13T03:25:02.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Activiteit.cs",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\CLActiBuddy\\Activiteit.cs",
+              "RelativeDocumentMoniker": "CLActiBuddy\\Activiteit.cs",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\CLActiBuddy\\Activiteit.cs",
+              "RelativeToolTip": "CLActiBuddy\\Activiteit.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAAA4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T03:16:00.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CLActiBuddy.csproj",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\CLActiBuddy\\CLActiBuddy.csproj",
+              "RelativeDocumentMoniker": "CLActiBuddy\\CLActiBuddy.csproj",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\CLActiBuddy\\CLActiBuddy.csproj",
+              "RelativeToolTip": "CLActiBuddy\\CLActiBuddy.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-08-13T03:15:42.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WpfUser\\MainWindow.xaml",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\MainWindow.xaml",
+              "RelativeToolTip": "WpfUser\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-13T02:45:30.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "WpfUser\\LoginWindow.xaml",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\LoginWindow.xaml",
+              "RelativeToolTip": "WpfUser\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-13T02:45:29.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ReadActiviteitPage.xaml",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\ReadActiviteitPage.xaml",
+              "RelativeDocumentMoniker": "WpfUser\\ReadActiviteitPage.xaml",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\ReadActiviteitPage.xaml",
+              "RelativeToolTip": "WpfUser\\ReadActiviteitPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-13T02:39:11.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ActiviteitenPage.xaml",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\ActiviteitenPage.xaml",
+              "RelativeDocumentMoniker": "WpfUser\\ActiviteitenPage.xaml",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\ActiviteitenPage.xaml",
+              "RelativeToolTip": "WpfUser\\ActiviteitenPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-13T02:22:51.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ReadActiviteitPage.xaml",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\ReadActiviteitPage.xaml",
+              "RelativeDocumentMoniker": "WpfAdmin\\ReadActiviteitPage.xaml",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\ReadActiviteitPage.xaml",
+              "RelativeToolTip": "WpfAdmin\\ReadActiviteitPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-13T01:33:06.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PersonenPage.xaml",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\PersonenPage.xaml",
+              "RelativeDocumentMoniker": "WpfAdmin\\PersonenPage.xaml",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\PersonenPage.xaml",
+              "RelativeToolTip": "WpfAdmin\\PersonenPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-13T01:33:05.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ReadActiviteitPage.xaml.cs",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\ReadActiviteitPage.xaml.cs",
+              "RelativeDocumentMoniker": "WpfUser\\ReadActiviteitPage.xaml.cs",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\ReadActiviteitPage.xaml.cs",
+              "RelativeToolTip": "WpfUser\\ReadActiviteitPage.xaml.cs",
+              "ViewState": "AQIAAEMAAAAAAAAAAAAqwCAAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T00:59:46.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "OrganiserenPage.xaml.cs",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\OrganiserenPage.xaml.cs",
+              "RelativeDocumentMoniker": "WpfUser\\OrganiserenPage.xaml.cs",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\OrganiserenPage.xaml.cs",
+              "RelativeToolTip": "WpfUser\\OrganiserenPage.xaml.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAqwCoAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T00:30:17.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfUser\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfUser\\MainWindow.xaml.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAqwBQAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T00:29:41.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfUser\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "WpfUser\\LoginWindow.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAIBJwCIAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T00:28:28.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ConfirmatiePage.xaml.cs",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\ConfirmatiePage.xaml.cs",
+              "RelativeDocumentMoniker": "WpfUser\\ConfirmatiePage.xaml.cs",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\ConfirmatiePage.xaml.cs",
+              "RelativeToolTip": "WpfUser\\ConfirmatiePage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T00:22:43.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ActiviteitenPage.xaml.cs",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\ActiviteitenPage.xaml.cs",
+              "RelativeDocumentMoniker": "WpfUser\\ActiviteitenPage.xaml.cs",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\ActiviteitenPage.xaml.cs",
+              "RelativeToolTip": "WpfUser\\ActiviteitenPage.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAOAAAABNAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T00:15:36.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PersonenPage.xaml.cs",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\PersonenPage.xaml.cs",
+              "RelativeDocumentMoniker": "WpfAdmin\\PersonenPage.xaml.cs",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\PersonenPage.xaml.cs",
+              "RelativeToolTip": "WpfAdmin\\PersonenPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T00:12:19.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfAdmin\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfAdmin\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAAFwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T00:05:56.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfAdmin\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "WpfAdmin\\LoginWindow.xaml.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAqwBMAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T00:04:46.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ConfirmatiePage.xaml.cs",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\ConfirmatiePage.xaml.cs",
+              "RelativeDocumentMoniker": "WpfAdmin\\ConfirmatiePage.xaml.cs",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\ConfirmatiePage.xaml.cs",
+              "RelativeToolTip": "WpfAdmin\\ConfirmatiePage.xaml.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAEEAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-12T23:57:39.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ActiviteitenPage.xaml.cs",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\ActiviteitenPage.xaml.cs",
+              "RelativeDocumentMoniker": "WpfAdmin\\ActiviteitenPage.xaml.cs",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\ActiviteitenPage.xaml.cs",
+              "RelativeToolTip": "WpfAdmin\\ActiviteitenPage.xaml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAN0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-12T23:31:37.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateUpdateActiviteitPage.xaml.cs",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\CreateUpdateActiviteitPage.xaml.cs",
+              "RelativeDocumentMoniker": "WpfUser\\CreateUpdateActiviteitPage.xaml.cs",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\CreateUpdateActiviteitPage.xaml.cs",
+              "RelativeToolTip": "WpfUser\\CreateUpdateActiviteitPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIYBAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-12T21:11:19.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CreateUpdateActiviteitPage.xaml",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\CreateUpdateActiviteitPage.xaml",
+              "RelativeDocumentMoniker": "WpfUser\\CreateUpdateActiviteitPage.xaml",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\CreateUpdateActiviteitPage.xaml",
+              "RelativeToolTip": "WpfUser\\CreateUpdateActiviteitPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-12T21:11:17.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrganiserenPage.xaml",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\OrganiserenPage.xaml",
+              "RelativeDocumentMoniker": "WpfUser\\OrganiserenPage.xaml",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfUser\\OrganiserenPage.xaml",
+              "RelativeToolTip": "WpfUser\\OrganiserenPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-12T21:11:14.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReadActiviteitPage.xaml.cs",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\ReadActiviteitPage.xaml.cs",
+              "RelativeDocumentMoniker": "WpfAdmin\\ReadActiviteitPage.xaml.cs",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\ReadActiviteitPage.xaml.cs",
+              "RelativeToolTip": "WpfAdmin\\ReadActiviteitPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-12T21:10:51.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "WpfAdmin\\LoginWindow.xaml",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\LoginWindow.xaml",
+              "RelativeToolTip": "WpfAdmin\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-12T20:50:15.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CreateUpdatePersoonPage.xaml",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\CreateUpdatePersoonPage.xaml",
+              "RelativeDocumentMoniker": "WpfAdmin\\CreateUpdatePersoonPage.xaml",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\CreateUpdatePersoonPage.xaml",
+              "RelativeToolTip": "WpfAdmin\\CreateUpdatePersoonPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-08-12T20:49:49.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateUpdatePersoonPage.xaml.cs",
+              "DocumentMoniker": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\CreateUpdatePersoonPage.xaml.cs",
+              "RelativeDocumentMoniker": "WpfAdmin\\CreateUpdatePersoonPage.xaml.cs",
+              "ToolTip": "C:\\Odisee\\OOAD project Noa Golger\\SlnActiBuddy\\WpfAdmin\\CreateUpdatePersoonPage.xaml.cs",
+              "RelativeToolTip": "WpfAdmin\\CreateUpdatePersoonPage.xaml.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAEwEAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-12T20:19:18.161Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

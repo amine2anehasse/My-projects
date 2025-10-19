@@ -1,0 +1,59 @@
+﻿@model IEnumerable<CarSharing.Domain.Entities.Car>
+
+@{
+    ViewData["Title"] = "Mijn wagens";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h2>Mijn wagens</h2>
+    <a class="btn btn-primary" asp-controller="Cars" asp-action="Create">
+        Nieuwe wagen toevoegen
+    </a>
+</div>
+
+@if (!Model.Any())
+{
+    <p>Je hebt nog geen wagens toegevoegd.</p>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Afbeelding</th>
+                <th>Merk</th>
+                <th>Type</th>
+                <th>Bouwjaar</th>
+                <th>Acties</th>
+            </tr>
+        </thead>
+        <tbody>
+        @foreach (var car in Model)
+        {
+            <tr>
+                <td>
+                    <img src="@car.ImageUrl" alt="@car.Brand" style="width:150px;" />
+                </td>
+                <td>@car.Brand</td>
+                <td>@car.Model</td>
+                <td>@car.Year</td>
+                <td>
+                    <a asp-controller="Cars"
+                       asp-action="Details"
+                       asp-route-id="@car.Id"
+                       asp-route-returnUrl="@Url.Action("MyCars", "Cars")"
+                       class="btn btn-info btn-sm">
+                        Details
+                    </a>
+                    <a asp-controller="Cars"
+                       asp-action="Edit"
+                       asp-route-id="@car.Id"
+                       class="btn btn-warning btn-sm">
+                        Bewerken
+                    </a>
+                </td>
+            </tr>
+        }
+        </tbody>
+    </table>
+}

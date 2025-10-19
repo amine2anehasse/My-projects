@@ -1,0 +1,63 @@
+﻿@model IEnumerable<CarSharing.Domain.Entities.Borrowing>
+
+@{
+    ViewData["Title"] = "Mijn aanvragen";
+}
+
+<h2>Mijn aanvragen</h2>
+
+@if (!Model.Any())
+{
+    <p>Je hebt nog geen aanvragen ingediend.</p>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Wagen</th>
+                <th>Begintijd</th>
+                <th>Eindtijd</th>
+                <th>Bericht</th>
+                <th>Status</th>
+                <th>Acties</th>
+            </tr>
+        </thead>
+        <tbody>
+@foreach (var b in Model)
+{
+    <tr>
+        <td>@b.Car.Brand @b.Car.Model</td>
+        <td>@b.StartTime.ToString("g")</td>
+        <td>@b.EndTime.ToString("g")</td>
+        <td>@(string.IsNullOrWhiteSpace(b.Message) ? "-" : b.Message)</td>
+        <td>
+            @switch (b.Status)
+            {
+                case CarSharing.Domain.Enums.BorrowingStatus.Pending:
+                    <span class="badge bg-warning text-dark">In afwachting</span>
+                    break;
+                case CarSharing.Domain.Enums.BorrowingStatus.Accepted:
+                    <span class="badge bg-success">Goedgekeurd</span>
+                    break;
+                case CarSharing.Domain.Enums.BorrowingStatus.Rejected:
+                    <span class="badge bg-danger">Geweigerd</span>
+                    break;
+            }
+        </td>
+        <td>
+            @* Alleen toekomstige aanvragen kunnen geannuleerd worden *@
+            @if (b.StartTime > DateTime.Now)
+            {
+                <form asp-action="Delete" method="post" style="display:inline">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" name="id" value="@b.Id" />
+                    <button type="submit" class="btn btn-sm btn-danger">Annuleren</button>
+                </form>
+            }
+        </td>
+    </tr>
+}
+        </tbody>
+    </table>
+}

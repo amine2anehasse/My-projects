@@ -1,0 +1,73 @@
+﻿@model IEnumerable<CarSharing.Domain.Entities.Borrowing>
+
+@{
+    ViewData["Title"] = "Inkomende aanvragen";
+}
+
+<h2>Inkomende aanvragen</h2>
+
+@if (!Model.Any())
+{
+    <p>Er zijn geen aanvragen.</p>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Wagen</th>
+                <th>Begintijd</th>
+                <th>Eindtijd</th>
+                <th>Aanvrager</th>
+                <th>Bericht</th>
+                <th>Status</th>
+                <th>Acties</th>
+            </tr>
+        </thead>
+        <tbody>
+@foreach (var b in Model)
+{
+    <tr>
+        <td>@b.Car.Brand @b.Car.Model</td>
+        <td>@b.StartTime.ToString("g")</td>
+        <td>@b.EndTime.ToString("g")</td>
+        <td>@($"{b.Borrower.FirstName} {b.Borrower.LastName}")</td>
+        <td>@(string.IsNullOrWhiteSpace(b.Message) ? "-" : b.Message)</td>
+        <td>
+            @switch (b.Status)
+            {
+                case CarSharing.Domain.Enums.BorrowingStatus.Pending:
+                    <span class="badge bg-warning text-dark">In afwachting</span>
+                    break;
+                case CarSharing.Domain.Enums.BorrowingStatus.Accepted:
+                    <span class="badge bg-success">Goedgekeurd</span>
+                    break;
+                case CarSharing.Domain.Enums.BorrowingStatus.Rejected:
+                    <span class="badge bg-danger">Geweigerd</span>
+                    break;
+            }
+        </td>
+        <td>
+            @if (b.Status == CarSharing.Domain.Enums.BorrowingStatus.Pending &&
+                b.StartTime > DateTime.Now)
+            {
+                <form asp-action="UpdateStatus" method="post" style="display:inline">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" name="id" value="@b.Id" />
+                    <input type="hidden" name="actionType" value="accept" />
+                    <button type="submit" class="btn btn-sm btn-success">Accepteren</button>
+                </form>
+
+                <form asp-action="UpdateStatus" method="post" style="display:inline">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" name="id" value="@b.Id" />
+                    <input type="hidden" name="actionType" value="reject" />
+                    <button type="submit" class="btn btn-sm btn-danger">Weigeren</button>
+                </form>
+            }
+        </td>
+    </tr>
+}
+        </tbody>
+    </table>
+}

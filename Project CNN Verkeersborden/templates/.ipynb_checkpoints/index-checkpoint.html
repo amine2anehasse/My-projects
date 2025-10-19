@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <title>Verkeersbord Herkenning</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1>Verkeersbord Herkenning</h1>
+
+    <input type="file" id="imageInput" accept="image/*">
+    <button onclick="uploadImage()">Voorspel</button>
+
+    <div id="preview"></div>
+    <div id="result"></div>
+</div>
+
+<script>
+function uploadImage() {
+    const fileInput = document.getElementById('imageInput');
+    if (fileInput.files.length === 0) {
+        alert("Selecteer eerst een afbeelding.");
+        return;
+    }
+
+    const file = fileInput.files[0];
+    const formData = new FormData();
+    formData.append('file', file);
+
+    // Preview de gekozen afbeelding
+    const reader = new FileReader();
+    reader.onload = function(e) {
+        document.getElementById('preview').innerHTML = `<img src="${e.target.result}" style="max-width:200px; margin-top:10px;">`;
+    };
+    reader.readAsDataURL(file);
+
+    fetch('/predict', {
+        method: 'POST',
+        body: formData
+    })
+    .then(resp => resp.json())
+    .then(data => {
+        document.getElementById('result').innerHTML = "<p><strong>Voorspelling:</strong> " + data.prediction + "</p>";
+    })
+    .catch(err => {
+        console.error(err);
+        document.getElementById('result').innerHTML = "<p style='color:red;'>Er is een fout opgetreden.</p>";
+    });
+}
+</script>
+</body>
+</html>

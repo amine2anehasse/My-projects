@@ -1,0 +1,28 @@
+C:\Odisee\BAD\Project\SlnCarSharing\CarSharing.Domain\obj\Debug\net8.0\CarSharing.Domain.csproj.AssemblyReference.cache
+C:\Odisee\BAD\Project\SlnCarSharing\CarSharing.Domain\obj\Debug\net8.0\CarSharing.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Odisee\BAD\Project\SlnCarSharing\CarSharing.Domain\obj\Debug\net8.0\CarSharing.Domain.AssemblyInfoInputs.cache
+C:\Odisee\BAD\Project\SlnCarSharing\CarSharing.Domain\obj\Debug\net8.0\CarSharing.Domain.AssemblyInfo.cs
+C:\Odisee\BAD\Project\SlnCarSharing\CarSharing.Domain\obj\Debug\net8.0\CarSharing.Domain.csproj.CoreCompileInputs.cache
+C:\Odisee\BAD\Project\SlnCarSharing\CarSharing.Domain\bin\Debug\net8.0\CarSharing.Domain.deps.json
+C:\Odisee\BAD\Project\SlnCarSharing\CarSharing.Domain\bin\Debug\net8.0\CarSharing.Domain.runtimeconfig.json
+C:\Odisee\BAD\Project\SlnCarSharing\CarSharing.Domain\bin\Debug\net8.0\CarSharing.Domain.dll
+C:\Odisee\BAD\Project\SlnCarSharing\CarSharing.Domain\bin\Debug\net8.0\CarSharing.Domain.pdb
+C:\Odisee\BAD\Project\SlnCarSharing\CarSharing.Domain\obj\Debug\net8.0\CarSharing.Domain.dll
+C:\Odisee\BAD\Project\SlnCarSharing\CarSharing.Domain\obj\Debug\net8.0\refint\CarSharing.Domain.dll
+C:\Odisee\BAD\Project\SlnCarSharing\CarSharing.Domain\obj\Debug\net8.0\CarSharing.Domain.pdb
+C:\Odisee\BAD\Project\SlnCarSharing\CarSharing.Domain\obj\Debug\net8.0\CarSharing.Domain.genruntimeconfig.cache
+C:\Odisee\BAD\Project\SlnCarSharing\CarSharing.Domain\obj\Debug\net8.0\ref\CarSharing.Domain.dll
+C:\Odisee\BAD\Project\SlnCarSharing Applicatie en WEB API\SlnCarSharing\CarSharing.Domain\bin\Debug\net8.0\CarSharing.Domain.deps.json
+C:\Odisee\BAD\Project\SlnCarSharing Applicatie en WEB API\SlnCarSharing\CarSharing.Domain\bin\Debug\net8.0\CarSharing.Domain.runtimeconfig.json
+C:\Odisee\BAD\Project\SlnCarSharing Applicatie en WEB API\SlnCarSharing\CarSharing.Domain\bin\Debug\net8.0\CarSharing.Domain.dll
+C:\Odisee\BAD\Project\SlnCarSharing Applicatie en WEB API\SlnCarSharing\CarSharing.Domain\bin\Debug\net8.0\CarSharing.Domain.pdb
+C:\Odisee\BAD\Project\SlnCarSharing Applicatie en WEB API\SlnCarSharing\CarSharing.Domain\obj\Debug\net8.0\CarSharing.Domain.csproj.AssemblyReference.cache
+C:\Odisee\BAD\Project\SlnCarSharing Applicatie en WEB API\SlnCarSharing\CarSharing.Domain\obj\Debug\net8.0\CarSharing.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Odisee\BAD\Project\SlnCarSharing Applicatie en WEB API\SlnCarSharing\CarSharing.Domain\obj\Debug\net8.0\CarSharing.Domain.AssemblyInfoInputs.cache
+C:\Odisee\BAD\Project\SlnCarSharing Applicatie en WEB API\SlnCarSharing\CarSharing.Domain\obj\Debug\net8.0\CarSharing.Domain.AssemblyInfo.cs
+C:\Odisee\BAD\Project\SlnCarSharing Applicatie en WEB API\SlnCarSharing\CarSharing.Domain\obj\Debug\net8.0\CarSharing.Domain.csproj.CoreCompileInputs.cache
+C:\Odisee\BAD\Project\SlnCarSharing Applicatie en WEB API\SlnCarSharing\CarSharing.Domain\obj\Debug\net8.0\CarSharing.Domain.dll
+C:\Odisee\BAD\Project\SlnCarSharing Applicatie en WEB API\SlnCarSharing\CarSharing.Domain\obj\Debug\net8.0\refint\CarSharing.Domain.dll
+C:\Odisee\BAD\Project\SlnCarSharing Applicatie en WEB API\SlnCarSharing\CarSharing.Domain\obj\Debug\net8.0\CarSharing.Domain.pdb
+C:\Odisee\BAD\Project\SlnCarSharing Applicatie en WEB API\SlnCarSharing\CarSharing.Domain\obj\Debug\net8.0\CarSharing.Domain.genruntimeconfig.cache
+C:\Odisee\BAD\Project\SlnCarSharing Applicatie en WEB API\SlnCarSharing\CarSharing.Domain\obj\Debug\net8.0\ref\CarSharing.Domain.dll

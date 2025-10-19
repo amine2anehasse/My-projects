@@ -1,0 +1,462 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|c:\\odisee\\bad\\project\\slncarsharing applicatie en web api\\slncarsharingapi\\carsharingapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|solutionrelative:carsharingapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|c:\\odisee\\bad\\project\\slncarsharing applicatie en web api\\slncarsharingapi\\carsharingapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|solutionrelative:carsharingapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|c:\\odisee\\bad\\project\\slncarsharing applicatie en web api\\slncarsharingapi\\carsharingapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|solutionrelative:carsharingapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|c:\\odisee\\bad\\project\\slncarsharing applicatie en web api\\slncarsharingapi\\carsharingapi\\validators\\borrowing\\createborrowingdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|solutionrelative:carsharingapi\\validators\\borrowing\\createborrowingdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|c:\\odisee\\bad\\project\\slncarsharing applicatie en web api\\slncarsharingapi\\carsharingapi\\services\\borrowingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|solutionrelative:carsharingapi\\services\\borrowingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|c:\\odisee\\bad\\project\\slncarsharing applicatie en web api\\slncarsharingapi\\carsharingapi\\model\\searchoptionborrowing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|solutionrelative:carsharingapi\\model\\searchoptionborrowing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|c:\\odisee\\bad\\project\\slncarsharing applicatie en web api\\slncarsharingapi\\carsharingapi\\model\\respons.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|solutionrelative:carsharingapi\\model\\respons.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|c:\\odisee\\bad\\project\\slncarsharing applicatie en web api\\slncarsharingapi\\carsharingapi\\model\\registermd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|solutionrelative:carsharingapi\\model\\registermd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|c:\\odisee\\bad\\project\\slncarsharing applicatie en web api\\slncarsharingapi\\carsharingapi\\model\\loginmd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|solutionrelative:carsharingapi\\model\\loginmd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|c:\\odisee\\bad\\project\\slncarsharing applicatie en web api\\slncarsharingapi\\carsharingapi\\entities\\borrowing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|solutionrelative:carsharingapi\\entities\\borrowing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|c:\\odisee\\bad\\project\\slncarsharing applicatie en web api\\slncarsharingapi\\carsharingapi\\dto\\borrowing\\createborrowingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|solutionrelative:carsharingapi\\dto\\borrowing\\createborrowingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|c:\\odisee\\bad\\project\\slncarsharing applicatie en web api\\slncarsharingapi\\carsharingapi\\dto\\borrowing\\borrowingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|solutionrelative:carsharingapi\\dto\\borrowing\\borrowingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|c:\\odisee\\bad\\project\\slncarsharing applicatie en web api\\slncarsharingapi\\carsharingapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|solutionrelative:carsharingapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|c:\\odisee\\bad\\project\\slncarsharing applicatie en web api\\slncarsharingapi\\carsharingapi\\controllers\\borrowingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|solutionrelative:carsharingapi\\controllers\\borrowingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|c:\\odisee\\bad\\project\\slncarsharing applicatie en web api\\slncarsharingapi\\carsharingapi\\controllers\\carscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|solutionrelative:carsharingapi\\controllers\\carscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|c:\\odisee\\bad\\project\\slncarsharing applicatie en web api\\slncarsharingapi\\carsharingapi\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|solutionrelative:carsharingapi\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|c:\\odisee\\bad\\project\\slncarsharing applicatie en web api\\slncarsharingapi\\carsharingapi\\services\\carservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|solutionrelative:carsharingapi\\services\\carservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|c:\\odisee\\bad\\project\\slncarsharing applicatie en web api\\slncarsharingapi\\carsharingapi\\validators\\car\\createcardtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|solutionrelative:carsharingapi\\validators\\car\\createcardtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|c:\\odisee\\bad\\project\\slncarsharing applicatie en web api\\slncarsharingapi\\carsharingapi\\services\\interfaces\\iborrowingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|solutionrelative:carsharingapi\\services\\interfaces\\iborrowingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|c:\\odisee\\bad\\project\\slncarsharing applicatie en web api\\slncarsharingapi\\carsharingapi\\services\\interfaces\\icarservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|solutionrelative:carsharingapi\\services\\interfaces\\icarservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|c:\\odisee\\bad\\project\\slncarsharing applicatie en web api\\slncarsharingapi\\carsharingapi\\common\\errors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|solutionrelative:carsharingapi\\common\\errors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|c:\\odisee\\bad\\project\\slncarsharing applicatie en web api\\slncarsharingapi\\carsharingapi\\common\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|solutionrelative:carsharingapi\\common\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|c:\\odisee\\bad\\project\\slncarsharing applicatie en web api\\slncarsharingapi\\carsharingapi\\dto\\car\\carlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|solutionrelative:carsharingapi\\dto\\car\\carlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|c:\\odisee\\bad\\project\\slncarsharing applicatie en web api\\slncarsharingapi\\carsharingapi\\carsharingapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|solutionrelative:carsharingapi\\carsharingapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|c:\\odisee\\bad\\project\\slncarsharing applicatie en web api\\slncarsharingapi\\carsharingapi\\dto\\car\\createcar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|solutionrelative:carsharingapi\\dto\\car\\createcar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|c:\\odisee\\bad\\project\\slncarsharing applicatie en web api\\slncarsharingapi\\carsharingapi\\entities\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F6A8AF-8202-49DB-AFA4-CBD74813E9DA}|CarSharingAPI\\CarSharingAPI.csproj|solutionrelative:carsharingapi\\entities\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 20,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "CarSharingAPI\\appsettings.Development.json",
+              "ToolTip": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\appsettings.Development.json",
+              "RelativeToolTip": "CarSharingAPI\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-03T02:52:51.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateBorrowingDtoValidator.cs",
+              "DocumentMoniker": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Validators\\Borrowing\\CreateBorrowingDtoValidator.cs",
+              "RelativeDocumentMoniker": "CarSharingAPI\\Validators\\Borrowing\\CreateBorrowingDtoValidator.cs",
+              "ToolTip": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Validators\\Borrowing\\CreateBorrowingDtoValidator.cs",
+              "RelativeToolTip": "CarSharingAPI\\Validators\\Borrowing\\CreateBorrowingDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T02:34:07.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CreateCarDtoValidator.cs",
+              "DocumentMoniker": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Validators\\Car\\CreateCarDtoValidator.cs",
+              "RelativeDocumentMoniker": "CarSharingAPI\\Validators\\Car\\CreateCarDtoValidator.cs",
+              "ToolTip": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Validators\\Car\\CreateCarDtoValidator.cs",
+              "RelativeToolTip": "CarSharingAPI\\Validators\\Car\\CreateCarDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T02:32:39.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BorrowingService.cs",
+              "DocumentMoniker": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Services\\BorrowingService.cs",
+              "RelativeDocumentMoniker": "CarSharingAPI\\Services\\BorrowingService.cs",
+              "ToolTip": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Services\\BorrowingService.cs",
+              "RelativeToolTip": "CarSharingAPI\\Services\\BorrowingService.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAgwHsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T02:27:23.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CarService.cs",
+              "DocumentMoniker": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Services\\CarService.cs",
+              "RelativeDocumentMoniker": "CarSharingAPI\\Services\\CarService.cs",
+              "ToolTip": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Services\\CarService.cs",
+              "RelativeToolTip": "CarSharingAPI\\Services\\CarService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T02:26:44.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IBorrowingService.cs",
+              "DocumentMoniker": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Services\\Interfaces\\IBorrowingService.cs",
+              "RelativeDocumentMoniker": "CarSharingAPI\\Services\\Interfaces\\IBorrowingService.cs",
+              "ToolTip": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Services\\Interfaces\\IBorrowingService.cs",
+              "RelativeToolTip": "CarSharingAPI\\Services\\Interfaces\\IBorrowingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T02:24:05.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ICarService.cs",
+              "DocumentMoniker": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Services\\Interfaces\\ICarService.cs",
+              "RelativeDocumentMoniker": "CarSharingAPI\\Services\\Interfaces\\ICarService.cs",
+              "ToolTip": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Services\\Interfaces\\ICarService.cs",
+              "RelativeToolTip": "CarSharingAPI\\Services\\Interfaces\\ICarService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T02:23:10.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Errors.cs",
+              "DocumentMoniker": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Common\\Errors.cs",
+              "RelativeDocumentMoniker": "CarSharingAPI\\Common\\Errors.cs",
+              "ToolTip": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Common\\Errors.cs",
+              "RelativeToolTip": "CarSharingAPI\\Common\\Errors.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T02:18:26.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Result.cs",
+              "DocumentMoniker": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Common\\Result.cs",
+              "RelativeDocumentMoniker": "CarSharingAPI\\Common\\Result.cs",
+              "ToolTip": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Common\\Result.cs",
+              "RelativeToolTip": "CarSharingAPI\\Common\\Result.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T02:18:15.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CarSharingAPI\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "CarSharingAPI\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T23:10:12.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BorrowingsController.cs",
+              "DocumentMoniker": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Controllers\\BorrowingsController.cs",
+              "RelativeDocumentMoniker": "CarSharingAPI\\Controllers\\BorrowingsController.cs",
+              "ToolTip": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Controllers\\BorrowingsController.cs",
+              "RelativeToolTip": "CarSharingAPI\\Controllers\\BorrowingsController.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAcwE8AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T23:00:16.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CarsController.cs",
+              "DocumentMoniker": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Controllers\\CarsController.cs",
+              "RelativeDocumentMoniker": "CarSharingAPI\\Controllers\\CarsController.cs",
+              "ToolTip": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Controllers\\CarsController.cs",
+              "RelativeToolTip": "CarSharingAPI\\Controllers\\CarsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T22:59:34.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthenticationController.cs",
+              "DocumentMoniker": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Controllers\\AuthenticationController.cs",
+              "RelativeDocumentMoniker": "CarSharingAPI\\Controllers\\AuthenticationController.cs",
+              "ToolTip": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Controllers\\AuthenticationController.cs",
+              "RelativeToolTip": "CarSharingAPI\\Controllers\\AuthenticationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T22:59:16.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CreateCar.cs",
+              "DocumentMoniker": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Dto\\Car\\CreateCar.cs",
+              "RelativeDocumentMoniker": "CarSharingAPI\\Dto\\Car\\CreateCar.cs",
+              "ToolTip": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Dto\\Car\\CreateCar.cs",
+              "RelativeToolTip": "CarSharingAPI\\Dto\\Car\\CreateCar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T22:46:27.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SearchOptionBorrowing.cs",
+              "DocumentMoniker": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Model\\SearchOptionBorrowing.cs",
+              "RelativeDocumentMoniker": "CarSharingAPI\\Model\\SearchOptionBorrowing.cs",
+              "ToolTip": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Model\\SearchOptionBorrowing.cs",
+              "RelativeToolTip": "CarSharingAPI\\Model\\SearchOptionBorrowing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T22:41:02.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Respons.cs",
+              "DocumentMoniker": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Model\\Respons.cs",
+              "RelativeDocumentMoniker": "CarSharingAPI\\Model\\Respons.cs",
+              "ToolTip": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Model\\Respons.cs",
+              "RelativeToolTip": "CarSharingAPI\\Model\\Respons.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T22:40:49.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegisterMD.cs",
+              "DocumentMoniker": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Model\\RegisterMD.cs",
+              "RelativeDocumentMoniker": "CarSharingAPI\\Model\\RegisterMD.cs",
+              "ToolTip": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Model\\RegisterMD.cs",
+              "RelativeToolTip": "CarSharingAPI\\Model\\RegisterMD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T22:40:38.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginMD.cs",
+              "DocumentMoniker": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Model\\LoginMD.cs",
+              "RelativeDocumentMoniker": "CarSharingAPI\\Model\\LoginMD.cs",
+              "ToolTip": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Model\\LoginMD.cs",
+              "RelativeToolTip": "CarSharingAPI\\Model\\LoginMD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T22:40:22.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "CarSharingAPI\\appsettings.json",
+              "ToolTip": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\appsettings.json",
+              "RelativeToolTip": "CarSharingAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-26T22:31:41.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CarSharingAPI.http",
+              "DocumentMoniker": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\CarSharingAPI.http",
+              "RelativeDocumentMoniker": "CarSharingAPI\\CarSharingAPI.http",
+              "ToolTip": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\CarSharingAPI.http",
+              "RelativeToolTip": "CarSharingAPI\\CarSharingAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-07-26T22:30:02.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CreateBorrowingDto.cs",
+              "DocumentMoniker": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Dto\\Borrowing\\CreateBorrowingDto.cs",
+              "RelativeDocumentMoniker": "CarSharingAPI\\Dto\\Borrowing\\CreateBorrowingDto.cs",
+              "ToolTip": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Dto\\Borrowing\\CreateBorrowingDto.cs",
+              "RelativeToolTip": "CarSharingAPI\\Dto\\Borrowing\\CreateBorrowingDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T22:27:22.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BorrowingDto.cs",
+              "DocumentMoniker": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Dto\\Borrowing\\BorrowingDto.cs",
+              "RelativeDocumentMoniker": "CarSharingAPI\\Dto\\Borrowing\\BorrowingDto.cs",
+              "ToolTip": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Dto\\Borrowing\\BorrowingDto.cs",
+              "RelativeToolTip": "CarSharingAPI\\Dto\\Borrowing\\BorrowingDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T22:27:05.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CarListDto.cs",
+              "DocumentMoniker": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Dto\\Car\\CarListDto.cs",
+              "RelativeDocumentMoniker": "CarSharingAPI\\Dto\\Car\\CarListDto.cs",
+              "ToolTip": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Dto\\Car\\CarListDto.cs",
+              "RelativeToolTip": "CarSharingAPI\\Dto\\Car\\CarListDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T22:26:49.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Borrowing.cs",
+              "DocumentMoniker": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Entities\\Borrowing.cs",
+              "RelativeDocumentMoniker": "CarSharingAPI\\Entities\\Borrowing.cs",
+              "ToolTip": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Entities\\Borrowing.cs",
+              "RelativeToolTip": "CarSharingAPI\\Entities\\Borrowing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T22:11:55.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Entities\\Car.cs",
+              "RelativeDocumentMoniker": "CarSharingAPI\\Entities\\Car.cs",
+              "ToolTip": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Entities\\Car.cs",
+              "RelativeToolTip": "CarSharingAPI\\Entities\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T22:11:45.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Program.cs",
+              "RelativeDocumentMoniker": "CarSharingAPI\\Program.cs",
+              "ToolTip": "C:\\Odisee\\BAD\\Project\\SlnCarSharing Applicatie en WEB API\\SlnCarSharingAPI\\CarSharingAPI\\Program.cs",
+              "RelativeToolTip": "CarSharingAPI\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwF0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T21:28:14.378Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+﻿@model IEnumerable<CarSharing.Domain.Entities.Car>
+
+@{
+    ViewData["Title"] = "Wagens";
+}
+
+<h2>Overzicht van alle wagens</h2>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Afbeelding</th>
+            <th>Merk</th>
+            <th>Type</th>
+            <th>Bouwjaar</th>
+            <th>Acties</th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var car in Model)
+{
+        <tr>
+            <td>
+                <img src="@car.ImageUrl" alt="@car.Brand" style="width:150px;height:auto;" />
+            </td>
+            <td>@car.Brand</td>
+            <td>@car.Model</td>
+            <td>@car.Year</td>
+            <td>
+                <a asp-controller="Cars"
+                   asp-action="Details"
+                   asp-route-id="@car.Id"
+                   asp-route-returnUrl="@Url.Action("Index", "Cars")"
+                   class="btn btn-info btn-sm">Details
+                </a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CLActiBuddy", "CLActiBuddy\CLActiBuddy.csproj", "{0FBA3442-8A40-43B9-8DFE-7339F5D1812F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WpfAdmin", "WpfAdmin\WpfAdmin.csproj", "{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WpfUser", "WpfUser\WpfUser.csproj", "{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0FBA3442-8A40-43B9-8DFE-7339F5D1812F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0FBA3442-8A40-43B9-8DFE-7339F5D1812F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0FBA3442-8A40-43B9-8DFE-7339F5D1812F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0FBA3442-8A40-43B9-8DFE-7339F5D1812F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{87EF5A2B-0337-4E8A-AB4B-811C20F7078E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E4F75792-30BE-4CB0-80E5-6B707B1A6F1E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AF469345-F209-43C8-BEC0-24EDB2FF92F8}
+	EndGlobalSection
+EndGlobal

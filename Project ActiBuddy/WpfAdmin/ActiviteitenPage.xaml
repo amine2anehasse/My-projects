@@ -1,0 +1,29 @@
+﻿<Page x:Class="WpfAdmin.ActiviteitenPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:WpfAdmin"
+      mc:Ignorable="d" 
+      d:DesignHeight="680" d:DesignWidth="970"
+      Title="ActiviteitenPage">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <Grid Background="WhiteSmoke">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="200"/>
+                <ColumnDefinition Width="1*"/>
+            </Grid.ColumnDefinitions>
+            <StackPanel Grid.Column="0" Orientation="Vertical" HorizontalAlignment="Left" Margin="10">
+                <Label Content="Zoek:" Margin="10,0,0,0" FontSize="16"/>
+                <TextBox x:Name="txbZoekbalk" Margin="10" FontSize="16" TextChanged="TxbZoekbak_TextChanged" Foreground="Gray"/>
+                <CheckBox x:Name="cbxHobby" Content="hobby" Margin="10" Checked="CbxHobby_Checked" Unchecked="CbxHobby_UnChecked"/>
+                <CheckBox x:Name="cbxCultuur" Content="cultuur" Margin="10" Checked="CbxCultuur_Checked" Unchecked="CbxCultuur_UnChecked"/>
+                <CheckBox x:Name="cbxSport" Content="sport" Margin="10" Checked="CbxSport_Checked" Unchecked="CbxSport_UnChecked"/>
+                <DatePicker x:Name="DpkDatum" Margin="10" SelectedDateChanged="DpkDatum_OnSelectedDateChanged"/>
+                <Button x:Name="btnWisFilters" Margin="10" Height="25" Width="150" Content="📃 Wis filters" Background="White" FontSize="16" Click="BtnWisFilters_Click"/>
+                </StackPanel>
+            <WrapPanel x:Name="pnlActiviteiten" Grid.Column="1" Margin="10" Background="White"/>
+        </Grid>
+    </ScrollViewer>
+</Page>
